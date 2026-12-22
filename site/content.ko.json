@@ -1,0 +1,189 @@
+{
+  "lang": "ko",
+  "page": "index.html",
+  "title": "Cassiiopeia: 오픈소스 프로젝트 모음",
+  "description": "AI 에이전트 스킬, Spring Boot 라이브러리, 학습 튜터, 데스크톱 앱까지. Cassiiopeia가 만든 오픈소스 15개의 소개 페이지를 한곳에 모았습니다.",
+  "brand": "Cassiiopeia",
+  "mark": "C",
+  "accent": "#33334d",
+  "accent_deep": "#1f1f33",
+  "tint": "#e8e8f1",
+  "ring": "#dadae8",
+  "repo_url": "https://github.com/Cassiiopeia",
+  "skip": "본문으로 건너뛰기",
+  "nav_label": "페이지 안 이동",
+  "links_label": "다른 페이지",
+  "nav": {
+    "features": "프로젝트",
+    "start": "써 보기",
+    "faq": "질문"
+  },
+  "docs": {
+    "label": "모든 저장소",
+    "href": "https://github.com/Cassiiopeia?tab=repositories"
+  },
+  "hero": {
+    "tag": "오픈소스 모음",
+    "h1_1": "Cassiiopeia의",
+    "h1_em": "오픈소스,",
+    "h1_3": "한곳에서",
+    "lead": "AI 에이전트 스킬, Spring Boot 라이브러리, 학습 튜터, 데스크톱 앱까지. 소개 페이지가 있는 프로젝트 15개를 모았습니다.",
+    "cta": "프로젝트 보기",
+    "cta_href": "#features",
+    "second": "GitHub 저장소 전체",
+    "second_href": "https://github.com/Cassiiopeia?tab=repositories"
+  },
+  "card": {
+    "title": "cassiiopeia.github.io",
+    "lines": [
+      "{m}# 에이전트 스킬과 개발 도구{/m}",
+      "{a}projectops{/a}  pro-linkedin  ProKaTalk",
+      "pro-codewave  pro-judge  gbrain-dock",
+      "{m}# Spring Boot, Java 라이브러리{/m}",
+      "{a}suh-logger{/a}  suh-api-log  SUH-AIder",
+      "suh-random-engine  pro-sejongpeia",
+      "{m}# 학습 튜터와 앱{/m}",
+      "{a}interview-sparring{/a}  toeic-tutor",
+      "paper-study  pro-pog-maker"
+    ]
+  },
+  "features": {
+    "title": "소개 페이지가 있는 프로젝트",
+    "lead": "이름을 누르면 각 프로젝트의 소개 페이지로 갑니다. 설치와 사용법은 거기서 이어집니다.",
+    "items": [
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/projectops/\">projectops <span aria-hidden=\"true\">↗</span></a>",
+        "p": "설치 한 번으로 이슈, 브랜치, 릴리스 PR, 배포까지. 단계마다 에이전트 스킬이 함께 움직이고, 증거는 이슈에 남깁니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/pro-linkedin/\">pro-linkedin <span aria-hidden=\"true\">↗</span></a>",
+        "p": "AI 에이전트와 대화하며 LinkedIn 프로필과 글을 다듬습니다. 바뀔 내용을 먼저 보고, 승인한 것만 게시합니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/ProKaTalk/\">ProKaTalk <span aria-hidden=\"true\">↗</span></a>",
+        "p": "카톡방에 무슨 말이 오갔는지 에이전트에게 묻고, 답장까지 맡깁니다. 내 Mac이나 Windows PC의 카카오톡을 씁니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/pro-codewave/\">pro-codewave <span aria-hidden=\"true\">↗</span></a>",
+        "p": "커밋 전에 git diff를 읽어 위험 패턴, 빠뜨린 형제 코드, SQL에서 Java, 화면까지 이어지는 영향 경로를 찾습니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/pro-judge/\">pro-judge <span aria-hidden=\"true\">↗</span></a>",
+        "p": "공고와 심사기준을 주면 에이전트가 그 대회 심사위원이 되어 채점하고, 어디를 고치면 몇 점이 오르는지 알려 줍니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/gbrain-dock/\">gbrain-dock <span aria-hidden=\"true\">↗</span></a>",
+        "p": "gbrain을 한 번에 설치하고 계속 실행되게 지켜, 내 컴퓨터의 AI 코딩 도구들이 하나의 기억을 함께 쓰게 합니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/suh-logger/\">suh-logger <span aria-hidden=\"true\">↗</span></a>",
+        "p": "어노테이션 하나로 Spring 로그를 읽기 좋게 남기고, 토큰과 비밀번호는 기본으로 가립니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/suh-api-log/\">suh-api-log <span aria-hidden=\"true\">↗</span></a>",
+        "p": "어노테이션 한 줄로 API 변경 이력을 Swagger UI에 자동으로 표시하는 Spring Boot 라이브러리입니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/SUH-AIder/\">SUH-AIder <span aria-hidden=\"true\">↗</span></a>",
+        "p": "AI 서버와 간편하게 통신할 수 있는 Spring Boot 라이브러리입니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/suh-random-engine/\">suh-random-engine <span aria-hidden=\"true\">↗</span></a>",
+        "p": "형용사와 명사를 조합해 약 96만 가지 랜덤 닉네임을 만드는 Java 라이브러리입니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/pro-sejongpeia/\">pro-sejongpeia <span aria-hidden=\"true\">↗</span></a>",
+        "p": "세종대 학번 인증부터 학과, 강의, 학사일정, 학식까지 Java, Python, Node.js에서 호출 한 번으로 가져옵니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/interview-sparring/\">interview-sparring <span aria-hidden=\"true\">↗</span></a>",
+        "p": "Claude Code에서 도는 면접 준비 스파링 상대. 질문을 던지고, 가장 큰 문제를 짚고, 내 말로 다듬은 답을 보여 줍니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/toeic-tutor/\">toeic-tutor <span aria-hidden=\"true\">↗</span></a>",
+        "p": "토익 RC와 토익스피킹을 문제 풀이, 근거 채점, 복습으로 훈련하는 Claude Code 튜터입니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/paper-study/\">paper-study <span aria-hidden=\"true\">↗</span></a>",
+        "p": "논문을 끝까지 읽게 만드는 튜터 저장소. 답해야 다음이 열리고, 답한 것은 카드가 되어 다시 돌아옵니다."
+      },
+      {
+        "h": "<a href=\"https://cassiiopeia.github.io/pro-pog-maker/\">pro-pog-maker <span aria-hidden=\"true\">↗</span></a>",
+        "p": "게임 클립을 넣으면 유행곡 비트드랍에 킬이 정확히 떨어지는 9:16 쇼츠가 나옵니다."
+      }
+    ]
+  },
+  "start": {
+    "title": "명령 한 줄로 써 보기",
+    "lead": "몇몇 프로젝트는 설치 없이 바로 시작합니다. 명령은 각 레포 README에 있는 그대로입니다.",
+    "steps": [
+      {
+        "h": "GitHub 작업 흐름을 붙입니다",
+        "p": "projectops: 이슈에서 배포까지 한 번에 설치합니다.",
+        "tabs": [
+          {
+            "label": "npx",
+            "code": "npx projectops"
+          }
+        ]
+      },
+      {
+        "h": "에이전트에게 카카오톡을 맡깁니다",
+        "p": "ProKaTalk: Claude Code, Codex, Cursor 같은 에이전트에 스킬을 넣습니다.",
+        "tabs": [
+          {
+            "label": "npx",
+            "code": "npx skills add Cassiiopeia/ProKaTalk"
+          }
+        ]
+      },
+      {
+        "h": "커밋 전에 내 변경을 검사합니다",
+        "p": "pro-codewave: 검사할 git 저장소에서 실행합니다. Node.js 18 이상과 Python 3.9 이상이 필요합니다.",
+        "tabs": [
+          {
+            "label": "npx",
+            "code": "npx github:Cassiiopeia/pro-codewave review --working"
+          }
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": "자주 묻는 질문",
+    "items": [
+      {
+        "q": "설치 방법은 어디서 보나요?",
+        "a": "각 소개 페이지의 시작하기와 레포 README에 있습니다. 위 카드의 이름을 누르면 소개 페이지로 갑니다."
+      },
+      {
+        "q": "버그나 제안은 어디로 보내나요?",
+        "a": "해당 프로젝트 레포의 이슈로 남겨 주세요. 예: <a href=\"https://github.com/Cassiiopeia/projectops/issues\">projectops 이슈</a>."
+      },
+      {
+        "q": "여기 없는 저장소도 있나요?",
+        "a": "이 페이지에는 소개 페이지가 있는 프로젝트만 모았습니다. 전체 저장소는 <a href=\"https://github.com/Cassiiopeia?tab=repositories\">GitHub</a>에서 볼 수 있습니다."
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Cassiiopeia"
+    },
+    {
+      "label": "저장소",
+      "href": "https://github.com/Cassiiopeia?tab=repositories"
+    },
+    {
+      "label": "이 사이트 소스",
+      "href": "https://github.com/Cassiiopeia/Cassiiopeia.github.io"
+    }
+  ],
+  "back_top": "맨 위로",
+  "footnote": "만든 사람 @Cassiiopeia.",
+  "choose": "형식 고르기",
+  "copy": "복사",
+  "copied": "복사했어요.",
+  "copy_failed": "복사하지 못했어요. 직접 선택해 주세요."
+}
