@@ -1,0 +1,11 @@
+{
+  "publisherLine": "google.com, pub-2025665624324395, DIRECT, f08c47fec0942fa0",
+  "apps": [
+    { "name": "elum", "ios": { "id": "kr.twinfang.elum", "website": "https://elum.suhsaechan.kr/" }, "android": { "id": "kr.twinfang.elum", "website": "https://twin-fang.github.io/elum/" } },
+    { "name": "passQL", "ios": { "id": "com.coldredrice.passql", "website": "https://passql.suhsaechan.kr" }, "android": { "id": "com.coldredrice.passql", "website": "https://passql.suhsaechan.kr" } },
+    { "name": "EarLocAlert", "ios": { "id": "kr.suhsaechan.earlocAlert", "website": "https://earlocalert.suhsaechan.kr/" }, "android": { "id": "kr.suhsaechan.ear_loc_alert", "website": "https://earlocalert.suhsaechan.kr/" } },
+    { "name": "secbrief", "ios": { "id": "kr.suhsaechan.secbrief", "website": "https://secbrief.suhsaechan.kr/" }, "android": { "id": "kr.suhsaechan.secbrief", "website": "https://secbrief.suhsaechan.kr/" } },
+    { "name": "RomRom", "ios": { "id": "com.alom.romrom", "website": "https://romrom-c4008.web.app" }, "android": { "id": "com.alom.romrom", "website": "https://romrom.suhsaechan.kr" } },
+    { "name": "ballpen-shot", "ios": { "id": "kr.suhsaechan.ballpenShot", "website": "https://cassiiopeia.github.io/ballpen-shot/", "pendingIssue": "https://github.com/Cassiiopeia/ballpen-shot/issues/678" }, "android": { "id": "kr.suhsaechan.ballpen_shot", "website": "https://cassiiopeia.github.io/ballpen-shot/", "pendingIssue": "https://github.com/Cassiiopeia/ballpen-shot/issues/678" } }
+  ]
+}
