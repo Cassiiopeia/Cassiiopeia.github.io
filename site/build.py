@@ -59,6 +59,10 @@ def render(c: dict) -> str:
     other_link = (f'<a href="{other["href"]}" hreflang="{other["lang"]}" lang="{other["lang"]}">{other["name"]}</a>'
                   if other else "")
     alternates = "".join(f'<link rel="alternate" hreflang="{a["lang"]}" href="{a["href"]}">' for a in c.get("alternates", []))
+    # 검색 등록 확인 태그: 빠지면 구글, 네이버 등록이 풀림
+    search_tags = "".join(f'<meta name="{name}" content="{value}">\n' for name, value in c.get("verification", {}).items())
+    if c.get("url"):
+        search_tags += f'<link rel="canonical" href="{c["url"]}">\n<meta property="og:url" content="{c["url"]}">\n'
     nav = "".join(f'<a href="#{key}">{label}</a>' for key, label in c["nav"].items())
     docs = c.get("docs")  # 문서나 위키: 상단 메뉴 끝과 첫 화면 버튼으로 바로 간다
     if docs:
@@ -94,7 +98,7 @@ def render(c: dict) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{c['title']}</title>
+{search_tags}<title>{c['title']}</title>
 <meta name="description" content="{html.escape(c['description'])}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{html.escape(c['title'])}">

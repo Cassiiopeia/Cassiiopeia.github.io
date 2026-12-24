@@ -1,4 +1,9 @@
 {
+  "url": "https://cassiiopeia.github.io/",
+  "verification": {
+    "google-site-verification": "eVT9GGuOionvLyhY3doFnRPRxEkoap3t-wKLNi5NlaM",
+    "naver-site-verification": "26fc3f9673d54592fb7f70bba259be71b4774bc7"
+  },
   "lang": "ko",
   "page": "index.html",
   "title": "Cassiiopeia: 오픈소스 프로젝트 모음",
@@ -37,7 +42,7 @@
     "title": "cassiiopeia.github.io",
     "lines": [
       "{m}# 에이전트 스킬과 개발 도구{/m}",
-      "{a}projectops{/a}  pro-linkedin  ProKaTalk",
+      "{a}projectops{/a}  pro-linkku  ProKaTalk",
       "pro-codewave  pro-judge  gbrain-dock",
       "{m}# Spring Boot, Java 라이브러리{/m}",
       "{a}suh-logger{/a}  suh-api-log  SUH-AIder",
@@ -56,8 +61,8 @@
         "p": "설치 한 번으로 이슈, 브랜치, 릴리스 PR, 배포까지. 단계마다 에이전트 스킬이 함께 움직이고, 증거는 이슈에 남깁니다."
       },
       {
-        "h": "<a href=\"https://cassiiopeia.github.io/pro-linkedin/\">pro-linkedin <span aria-hidden=\"true\">↗</span></a>",
-        "p": "AI 에이전트와 대화하며 LinkedIn 프로필과 글을 다듬습니다. 바뀔 내용을 먼저 보고, 승인한 것만 게시합니다."
+        "h": "<a href=\"https://cassiiopeia.github.io/pro-linkku/ko.html\">링꾸(pro-linkku) <span aria-hidden=\"true\">↗</span></a>",
+        "p": "말로 하는 링크드인 꾸미기. AI 에이전트와 대화하며 프로필과 글을 다듬습니다. 바뀔 내용을 먼저 보고, 승인한 것만 게시합니다."
       },
       {
         "h": "<a href=\"https://cassiiopeia.github.io/ProKaTalk/\">ProKaTalk <span aria-hidden=\"true\">↗</span></a>",
