@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cassiiopeia.github.io/ProKaTalk/sitemap.xml
+Sitemap: https://cassiiopeia.github.io/gbrain-dock/sitemap.xml
+Sitemap: https://cassiiopeia.github.io/pro-judge/sitemap.xml
+Sitemap: https://cassiiopeia.github.io/pro-linkku/sitemap.xml
+Sitemap: https://cassiiopeia.github.io/projectops/sitemap.xml
+Sitemap: https://cassiiopeia.github.io/suh-api-log/sitemap.xml
+Sitemap: https://cassiiopeia.github.io/suh-random-engine/sitemap.xml

@@ -11,3 +11,5 @@ rm -rf img && cp -r /tmp/hub-build/img img
 ```
 
 `app-ads.txt`, `google89a0d6ac0049ff75.html` 은 빌드와 상관없는 파일이니 그대로 둡니다.
+
+`pro-linkedin/`는 이름이 바뀐 [pro-linkku](https://cassiiopeia.github.io/pro-linkku/) 소개 페이지로 넘기는 페이지입니다. `robots.txt`에는 각 소개 페이지의 사이트맵 주소가 있습니다.
